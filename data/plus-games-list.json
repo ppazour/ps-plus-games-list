@@ -3174,8 +3174,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1119/4b2bc50a0bb1fa4a27273cd583b59e922de33a3d9da23a59.png",
         "name": "Crow Country",
         "nameEn": "Crow Country",
-        "productId": "EP6092-CUSA45566_00-0479825755214299",
-        "releaseDate": "2024-10-22T15:00:00Z",
+        "productId": "EP6092-PPSA19068_00-0774729484968635",
+        "releaseDate": "2024-05-09T15:00:00Z",
         "streamingSupported": true
       },
       {
@@ -5179,7 +5179,7 @@
         "genre": [
           "ROLE_PLAYING_GAMES"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
         "name": "Fallout 76 PS4 & PS5",
         "nameEn": "Fallout 76 PS4 & PS5",
         "productId": "EP1003-PPSA30933_00-PROJECTSYMES0000",
@@ -6236,7 +6236,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -6278,11 +6280,15 @@
           "descriptors": [
             {
               "description": "Gemäßigte Kraftausdrücke",
-              "name": "PEGI_MILD_SWEARING"
+              "name": "PEGI_MILD_SWEARING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -12250,12 +12256,14 @@
             {
               "description": "Horror",
               "name": "PEGI_HORROR",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/horror.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/horror.png"
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/fear.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/fear.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
