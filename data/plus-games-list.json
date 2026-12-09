@@ -149,7 +149,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -1511,7 +1513,9 @@
             },
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -3049,7 +3053,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -6658,7 +6664,7 @@
         "genre": [
           "ACTION"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0517/741ac2e5afb13283621b253f320c1a27b080b2c90b6c03a6.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0721/f69305dbae8936e25b0c403574d67983925829c2bab27bb6.png",
         "name": "HELLDIVERS™ 2",
         "nameEn": "HELLDIVERS™ 2",
         "productId": "EP9000-PPSA06016_00-HELLDIVERS200000",
@@ -9118,11 +9124,15 @@
           "descriptors": [
             {
               "description": "Gemäßigte Kraftausdrücke",
-              "name": "PEGI_MILD_SWEARING"
+              "name": "PEGI_MILD_SWEARING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -11516,7 +11526,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -11541,7 +11553,7 @@
         "genre": [
           "ADVENTURE"
         ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1117/252b7056c5ed89c910b3182d8ca3bc60e21ffa136fb8d96f.png",
+        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2619/1510ac6af21227366b3818f4cc426ba153d37ab0f7501993.png",
         "name": "RuneScape: Dragonwilds",
         "nameEn": "RuneScape: Dragonwilds",
         "productId": "EP5300-PPSA34114_00-0779566544583078",
