@@ -1246,7 +1246,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -1779,12 +1781,14 @@
           "description": "PEGI 16",
           "descriptors": [
             {
-              "description": "Alkohol-/Tabakkonsum",
-              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
+              "description": "Intensive Gewalt",
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             },
             {
-              "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "description": "Alkohol-/Tabakkonsum",
+              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
             }
           ],
           "interactiveElements": [
@@ -2218,7 +2222,9 @@
             },
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             },
             {
               "description": "Implizite Gewalt",
@@ -2597,11 +2603,15 @@
           "descriptors": [
             {
               "description": "Gemäßigte Kraftausdrücke",
-              "name": "PEGI_MILD_SWEARING"
+              "name": "PEGI_MILD_SWEARING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -4152,7 +4162,9 @@
           "descriptors": [
             {
               "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -4420,12 +4432,16 @@
           "description": "PEGI 18",
           "descriptors": [
             {
-              "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Extreme Gewalt",
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -4646,7 +4662,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -4682,7 +4700,9 @@
           "descriptors": [
             {
               "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -4885,7 +4905,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -5109,12 +5131,16 @@
           "description": "PEGI 18",
           "descriptors": [
             {
-              "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Extreme Gewalt",
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -5858,8 +5884,8 @@
             {
               "description": "Horror",
               "name": "PEGI_HORROR",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/horror.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/horror.png"
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/fear.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/fear.png"
             }
           ],
           "interactiveElements": [],
@@ -6684,7 +6710,9 @@
             },
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -6990,12 +7018,16 @@
           "description": "PEGI 16",
           "descriptors": [
             {
-              "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Intensive Gewalt",
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -7026,7 +7058,9 @@
           "descriptors": [
             {
               "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Sexualisierte Gewalt",
@@ -7129,7 +7163,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -7323,14 +7359,16 @@
               "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
+              "description": "Sexuelle Andeutungen",
+              "name": "PEGI_SEXUAL_INNUENDO",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/sex.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/sex.png"
+            },
+            {
               "description": "Gewalt",
               "name": "PEGI_VIOLENCE",
               "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
               "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
-            },
-            {
-              "description": "Sexuelle Andeutungen",
-              "name": "PEGI_SEXUAL_INNUENDO"
             }
           ],
           "interactiveElements": [],
@@ -8205,22 +8243,28 @@
           "description": "PEGI 18",
           "descriptors": [
             {
+              "description": "Glücksspielthematik",
+              "name": "PEGI_SIMULATED_GAMBLING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/gambling.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/gambling.png"
+            },
+            {
               "description": "In-Game Purchases",
               "name": "PEGI_IN_GAME_PURCHASES",
               "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/ingamepurchases.png",
               "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/ingamepurchases.png"
             },
             {
-              "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
-            },
-            {
-              "description": "Glücksspielthematik",
-              "name": "PEGI_SIMULATED_GAMBLING"
-            },
-            {
               "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
+            },
+            {
+              "description": "Extreme Gewalt",
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -8539,7 +8583,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -8803,7 +8849,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -8838,7 +8886,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -9488,7 +9538,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -9629,16 +9681,20 @@
             {
               "description": "Horror",
               "name": "PEGI_HORROR",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/horror.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/horror.png"
-            },
-            {
-              "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/fear.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/fear.png"
             },
             {
               "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
+            },
+            {
+              "description": "Intensive Gewalt",
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             },
             {
               "description": "Nacktdarstellung",
@@ -9751,11 +9807,15 @@
           "descriptors": [
             {
               "description": "Gemäßigte Kraftausdrücke",
-              "name": "PEGI_MILD_SWEARING"
+              "name": "PEGI_MILD_SWEARING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -9830,7 +9890,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -10458,7 +10520,9 @@
           "descriptors": [
             {
               "description": "Glücksspielthematik",
-              "name": "PEGI_SIMULATED_GAMBLING"
+              "name": "PEGI_SIMULATED_GAMBLING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/gambling.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/gambling.png"
             }
           ],
           "interactiveElements": [
@@ -10905,7 +10969,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -11432,7 +11498,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -11572,12 +11640,14 @@
           "description": "PEGI 16",
           "descriptors": [
             {
-              "description": "Alkohol-/Tabakkonsum",
-              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
+              "description": "Intensive Gewalt",
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             },
             {
-              "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "description": "Alkohol-/Tabakkonsum",
+              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
             }
           ],
           "interactiveElements": [],
@@ -11680,7 +11750,9 @@
           "descriptors": [
             {
               "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -11772,7 +11844,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -12702,7 +12776,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -12954,7 +13030,9 @@
             },
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             },
             {
               "description": "Implizite Gewalt",
@@ -13032,12 +13110,14 @@
               "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/drugs.png"
             },
             {
-              "description": "Alkohol-/Tabakkonsum",
-              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Alkohol-/Tabakkonsum",
+              "name": "PEGI_USE_OF_ALCOHOL_TOBACCO"
             }
           ],
           "interactiveElements": [],
@@ -14000,12 +14080,14 @@
             {
               "description": "Horror",
               "name": "PEGI_HORROR",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/horror.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/horror.png"
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/fear.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/fear.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -14036,7 +14118,9 @@
           "descriptors": [
             {
               "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE"
+              "name": "PEGI_MILD_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -14270,12 +14354,16 @@
           "description": "PEGI 16",
           "descriptors": [
             {
-              "description": "Intensive Gewalt",
-              "name": "PEGI_STRONG_VIOLENCE"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Intensive Gewalt",
+              "name": "PEGI_STRONG_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -14420,12 +14508,16 @@
           "description": "PEGI 18",
           "descriptors": [
             {
-              "description": "Extreme Gewalt",
-              "name": "PEGI_EXTREME_VIOLENCE"
+              "description": "Kraftausdrücke",
+              "name": "PEGI_STRONG_LANGUAGE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
-              "description": "Kraftausdrücke",
-              "name": "PEGI_STRONG_LANGUAGE"
+              "description": "Extreme Gewalt",
+              "name": "PEGI_EXTREME_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -15664,7 +15756,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [
@@ -15741,7 +15835,9 @@
           "descriptors": [
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -16294,7 +16390,9 @@
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
@@ -16889,11 +16987,15 @@
           "descriptors": [
             {
               "description": "Gemäßigte Kraftausdrücke",
-              "name": "PEGI_MILD_SWEARING"
+              "name": "PEGI_MILD_SWEARING",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
             },
             {
               "description": "Moderate Gewalt",
-              "name": "PEGI_MODERATE_VIOLENCE"
+              "name": "PEGI_MODERATE_VIOLENCE",
+              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
+              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
             }
           ],
           "interactiveElements": [],
