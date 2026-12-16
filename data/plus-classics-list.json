@@ -3588,7 +3588,7 @@
   },
   {
     "catalogKey": "R",
-    "count": 16,
+    "count": 15,
     "games": [
       {
         "ageRating": {
@@ -3747,39 +3747,6 @@
         "nameEn": "Ratchet & Clank: Size Matters",
         "productId": "UP9000-PPSA14431_00-UCUS986330000000",
         "releaseDate": "2024-07-16T08:00:00Z",
-        "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "PEGI",
-          "description": "PEGI 7",
-          "descriptors": [
-            {
-              "description": "Gemäßigte Gewalt",
-              "name": "PEGI_MILD_VIOLENCE",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "PEGI_7",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/pegi/7.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/pegi/7.png"
-        },
-        "conceptId": 10015971,
-        "conceptUrl": "https://store.playstation.com/de-at/concept/10015971",
-        "device": [
-          "PS4",
-          "PS5"
-        ],
-        "genre": [
-          "ADVENTURE"
-        ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/d18e704e7223b7a33c0b49812dc06cf9cd89d70e549a1cd8.png",
-        "name": "Ratchet & Clank™",
-        "nameEn": "Ratchet & Clank™",
-        "productId": "UP9000-PPSA31556_00-SCUS971990000000",
-        "releaseDate": "2026-12-15T09:00:00Z",
         "streamingSupported": true
       },
       {
@@ -4891,7 +4858,7 @@
   },
   {
     "catalogKey": "T",
-    "count": 22,
+    "count": 21,
     "games": [
       {
         "ageRating": {
@@ -5029,40 +4996,6 @@
         "nameEn": "TEKKEN2 PS4 & PS5",
         "productId": "EP0700-PPSA07704_00-TEKKEN2000000000",
         "releaseDate": "2022-06-22T23:00:00Z",
-        "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "PEGI",
-          "description": "PEGI 12",
-          "descriptors": [
-            {
-              "description": "Vulgärsprache",
-              "name": "PEGI_LANGUAGE",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/language.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/language.png"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "PEGI_12",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/pegi/12.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/pegi/12.png"
-        },
-        "conceptId": 10012314,
-        "conceptUrl": "https://store.playstation.com/de-at/concept/10012314",
-        "device": [
-          "PS4",
-          "PS5"
-        ],
-        "genre": [
-          "PUZZLE",
-          "ARCADE"
-        ],
-        "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/4afa6dcb1141e3ba19e4c048e1fe7024cbf17618cec83f0e.png",
-        "name": "Tetris® Forever",
-        "nameEn": "Tetris® Forever",
-        "productId": "UP7818-PPSA25646_00-0489727546626150",
-        "releaseDate": "2024-11-12T17:00:00Z",
         "streamingSupported": true
       },
       {
