@@ -10188,7 +10188,7 @@
   },
   {
     "catalogKey": "P",
-    "count": 24,
+    "count": 23,
     "games": [
       {
         "ageRating": {
@@ -10819,39 +10819,6 @@
         "productId": "UP8103-PPSA21631_00-0349038686339467",
         "releaseDate": "2024-09-20T14:00:00Z",
         "streamingSupported": true
-      },
-      {
-        "ageRating": {
-          "authority": "PEGI",
-          "description": "PEGI 12",
-          "descriptors": [
-            {
-              "description": "Gewalt",
-              "name": "PEGI_VIOLENCE",
-              "url": "https://image.api.playstation.com/grc/images/descriptors/hd/pegi/violence.png",
-              "url4k": "https://image.api.playstation.com/grc/images/descriptors/4k/pegi/violence.png"
-            }
-          ],
-          "interactiveElements": [],
-          "name": "PEGI_12",
-          "url": "https://image.api.playstation.com/grc/images/ratings/hd/pegi/12.png",
-          "url4k": "https://image.api.playstation.com/grc/images/ratings/4k/pegi/12.png"
-        },
-        "conceptId": 233468,
-        "conceptUrl": "https://store.playstation.com/de-at/concept/233468",
-        "device": [
-          "PS4"
-        ],
-        "genre": [
-          "FIGHTING",
-          "FIGHTING"
-        ],
-        "imageUrl": "https://image.api.playstation.com/cdn/EP5002/CUSA15284_00/Vn4uKIDb5wwrwUl1rNZzm56STS7wi9IY.png",
-        "name": "Power Rangers: Battle For The Grid",
-        "nameEn": "Power Rangers: Battle For The Grid",
-        "productId": "EP5002-CUSA15284_00-BATTLEFORTHEGRID",
-        "releaseDate": "2019-04-02T22:00:00Z",
-        "streamingSupported": false
       },
       {
         "ageRating": {
@@ -13212,8 +13179,8 @@
         "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2115/H4VoqAkqQ4wMgqlIYdN2WLTD.png",
         "name": "Syberia - The World Before",
         "nameEn": "Syberia - The World Before",
-        "productId": "EP4295-PPSA02776_00-SYBERIA4PS5000EU",
-        "releaseDate": "2022-11-14T23:00:00Z",
+        "productId": "EP4295-CUSA24449_00-SYBERIA4000000EU",
+        "releaseDate": "2023-10-18T22:00:00Z",
         "streamingSupported": true
       }
     ]
